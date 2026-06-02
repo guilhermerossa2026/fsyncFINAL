@@ -565,14 +565,6 @@ nav a:hover::after {
   text-align: left;
 }
 
-.sobre-badge-text strong {
-  font-family: var(--font-barlow);
-  font-size: 14px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  color: var(--preto);
-}
-
 .sobre-badge-text span {
   font-size: 11px;
   color: var(--cinza-claro);
