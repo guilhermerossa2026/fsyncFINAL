@@ -46,17 +46,93 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (grid && btnPrev && btnNext) {
     btnNext.addEventListener('click', () => {
-      grid.scrollBy({ left: 350, behavior: 'smooth' });
+      const card = grid.querySelector('.servico-card');
+      const cardWidth = card ? card.offsetWidth : 350;
+      grid.scrollBy({ left: cardWidth + 24, behavior: 'smooth' });
     });
 
     btnPrev.addEventListener('click', () => {
-      grid.scrollBy({ left: -350, behavior: 'smooth' });
+      const card = grid.querySelector('.servico-card');
+      const cardWidth = card ? card.offsetWidth : 350;
+      grid.scrollBy({ left: -(cardWidth + 24), behavior: 'smooth' });
     });
 
-    grid.addEventListener('scroll', () => {
-      btnPrev.classList.toggle('hidden', grid.scrollLeft <= 10);
-      btnNext.classList.toggle('hidden', grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 10);
+    const updateServiceArrows = () => {
+      btnPrev.classList.toggle('hidden', grid.scrollLeft <= 15);
+      btnNext.classList.toggle('hidden', grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 15);
+    };
+
+    grid.addEventListener('scroll', updateServiceArrows);
+    // Inicialização
+    setTimeout(updateServiceArrows, 100);
+  }
+
+  // Slider de Portfólio (Nosso Trabalho)
+  const track = document.querySelector('.portfolio-track');
+  const arrowPrev = document.querySelector('.arrow-prev');
+  const arrowNext = document.querySelector('.arrow-next');
+
+  if (track && arrowPrev && arrowNext) {
+    const getScrollAmount = () => {
+      const card = track.querySelector('.portfolio-card');
+      const style = window.getComputedStyle(track);
+      const gap = parseFloat(style.gap) || 24;
+      const cardWidth = card ? card.offsetWidth : 400;
+      return cardWidth + gap;
+    };
+
+    arrowNext.addEventListener('click', () => {
+      track.scrollBy({ left: getScrollAmount(), behavior: 'smooth' });
     });
+
+    arrowPrev.addEventListener('click', () => {
+      track.scrollBy({ left: -getScrollAmount(), behavior: 'smooth' });
+    });
+
+    const updatePortfolioArrows = () => {
+      const maxScroll = track.scrollWidth - track.clientWidth;
+      arrowPrev.classList.toggle('hidden', track.scrollLeft <= 15);
+      arrowNext.classList.toggle('hidden', track.scrollLeft >= maxScroll - 15);
+    };
+
+    track.addEventListener('scroll', updatePortfolioArrows);
+    
+    // Suporte a Mouse Drag (Arrastar com o mouse no Desktop)
+    let isDown = false;
+    let startX;
+    let scrollLeft;
+
+    track.addEventListener('mousedown', (e) => {
+      isDown = true;
+      track.style.scrollSnapType = 'none';
+      track.style.scrollBehavior = 'auto';
+      startX = e.pageX - track.offsetLeft;
+      scrollLeft = track.scrollLeft;
+    });
+
+    const endDrag = () => {
+      if (!isDown) return;
+      isDown = false;
+      track.style.scrollSnapType = 'x mandatory';
+      track.style.scrollBehavior = 'smooth';
+    };
+
+    track.addEventListener('mouseleave', endDrag);
+    track.addEventListener('mouseup', endDrag);
+
+    track.addEventListener('mousemove', (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - track.offsetLeft;
+      const walk = (x - startX) * 1.5; // Multiplicador de velocidade de arraste
+      track.scrollLeft = scrollLeft - walk;
+    });
+
+    // Redimensionamento da tela recalcula setas
+    window.addEventListener('resize', updatePortfolioArrows);
+
+    // Inicialização
+    setTimeout(updatePortfolioArrows, 100);
   }
 
   // Intersection Observer para Reveal

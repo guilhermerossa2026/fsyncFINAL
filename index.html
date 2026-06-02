@@ -4,11 +4,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fsync TESTE</title>
+  <title>Fsync Studio | Agência de Branding, Vídeo e Estratégia Digital</title>
+  <meta name="description" content="A Fsync Studio combina estratégia, branding de luxo, produção de vídeos cinematográficos e posicionamento digital para transformar sua marca em uma referência de mercado.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
 
   <link rel="stylesheet" href="css/style.css">
@@ -54,33 +55,54 @@
   </nav>
 
   <section id="hero" class="reveal active">
-    <div class="hero-esquerda">
-      <h1>MARCAS FORTES CONSTROEM O FUTURO.</h1>
-      <a class="btn-hero" href="#contrate">Quero mais informações</a>
+    <div class="hero-container">
+      <div class="hero-esquerda">
+        <h1>MARCAS FORTES CONSTROEM O FUTURO.</h1>
+        <p class="hero-subtitle-top">Sua marca está a um SIM de virar referência no mercado.</p>
+        <a class="btn-hero" href="#contrate">Quero mais informações</a>
+      </div>
+      <div class="hero-direita">
+        <div class="hero-media-wrapper">
+          <div class="hero-video-mockup">
+            <video autoplay loop muted playsinline poster="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=800">
+              <source src="img/hero-video.mp4" type="video/mp4">
+              Seu navegador não suporta o elemento de vídeo.
+            </video>
+            <div class="hero-video-caption">
+              <strong>Esclub</strong>
+              <span>Jantar de Networking</span>
+            </div>
+          </div>
+          <div class="hero-media-badge">
+            <span class="material-symbols-outlined">videocam</span>
+            <span>FSYNC REEL 2026</span>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="hero-direita">
-      <p>Sua marca está a um SIM de virar referência no mercado.</p>
-    </div>
-
   </section>
 
-  <section class="logos-section">
+  <section class="hero-banner"></section>
+
+  <section class="logos-container">
     <div class="scroll-infinite">
       <div class="logos-slide">
-        <h2>FSYNC STUDIO</h2>
-        <h2>CREATIVE DESIGN</h2>
-        <h2>VIDEO PRODUCTION</h2>
-        <h2>BRANDING AGENCY</h2>
-        <h2>DIGITAL STRATEGY</h2>
-        <h2>FSYNC STUDIO</h2>
-      </div>
-      <div class="logos-slide">
-        <h2>FSYNC STUDIO</h2>
-        <h2>CREATIVE DESIGN</h2>
-        <h2>VIDEO PRODUCTION</h2>
-        <h2>BRANDING AGENCY</h2>
-        <h2>DIGITAL STRATEGY</h2>
-        <h2>FSYNC STUDIO</h2>
+        <!-- Grupo 1 -->
+        <img src="img/logos-scroll-infinite/Starbucks-Logo.png" alt="Starbucks">
+        <img src="img/logos-scroll-infinite/Pepsi_logo_2014.svg_.png" alt="Pepsi">
+        <img src="img/logos-scroll-infinite/McDonalds-Logo.png" alt="McDonalds">
+        <img src="img/logos-scroll-infinite/logo-apple.png.webp" alt="Apple">
+        <img src="img/logos-scroll-infinite/Lacoste-Logo.png" alt="Lacoste">
+        <img src="img/logos-scroll-infinite/FedEx-Logo.png" alt="FedEx">
+        <img src="img/logos-scroll-infinite/armani logo.png" alt="Armani">
+        <!-- Grupo 2 -->
+        <img src="img/logos-scroll-infinite/Starbucks-Logo.png" alt="Starbucks">
+        <img src="img/logos-scroll-infinite/Pepsi_logo_2014.svg_.png" alt="Pepsi">
+        <img src="img/logos-scroll-infinite/McDonalds-Logo.png" alt="McDonalds">
+        <img src="img/logos-scroll-infinite/logo-apple.png.webp" alt="Apple">
+        <img src="img/logos-scroll-infinite/Lacoste-Logo.png" alt="Lacoste">
+        <img src="img/logos-scroll-infinite/FedEx-Logo.png" alt="FedEx">
+        <img src="img/logos-scroll-infinite/armani logo.png" alt="Armani">
       </div>
     </div>
   </section>
@@ -96,36 +118,65 @@
   </section>
 
   <section id="produtos" class="reveal">
+    <div class="produtos-header">
+      <h2>O QUE FAZEMOS</h2>
+    </div>
+
     <div class="servicos-wrapper">
-      <button class="scroll-btn btn-prev hidden">
+      <button class="scroll-btn btn-prev hidden" aria-label="Anterior">
         <span class="material-symbols-outlined">chevron_left</span>
       </button>
       <div class="servicos-grid">
         <div class="servico-card">
-          <img src="img/Produtos/social-networking.png" alt="Social Media">
+          <div class="card-img-wrapper">
+            <img src="img/Produtos/social-media.png" alt="Social Media">
+          </div>
           <span class="servico-numero">01</span>
           <h3>Gestão de Redes Sociais</h3>
           <p>Criação e gestão de conteúdo estratégico para Instagram, TikTok e YouTube.</p>
         </div>
         <div class="servico-card">
-          <img src="img/Produtos/production-movie.avif" alt="Video">
+          <div class="card-img-wrapper">
+            <img src="img/Produtos/producao-video.png" alt="Video">
+          </div>
           <span class="servico-numero">02</span>
           <h3>Produção de vídeo</h3>
           <p>Reels, coberturas de eventos e vídeos institucionais de alta qualidade.</p>
         </div>
         <div class="servico-card">
-          <img src="img/Produtos/identidade-visual.avif" alt="Branding">
+          <div class="card-img-wrapper">
+            <img src="img/Produtos/identidade-visual.png" alt="Branding">
+          </div>
           <span class="servico-numero">03</span>
           <h3>Identidade Visual</h3>
           <p>Construímos marcas que são lembradas. Design e posicionamento estratégico.</p>
         </div>
         <div class="servico-card">
+          <div class="card-img-wrapper">
+            <img src="img/Produtos/criacao-logo.png" alt="Criação de Logo">
+          </div>
           <span class="servico-numero">04</span>
           <h3>Criação de logo</h3>
           <p>Desenvolvimento de logotipos únicos e memoráveis que traduzem a essência do seu negócio.</p>
         </div>
+        <div class="servico-card">
+          <div class="card-img-wrapper">
+            <img src="img/Produtos/trafego-pago.png" alt="Tráfego Pago">
+          </div>
+          <span class="servico-numero">05</span>
+          <h3>Gestão de Tráfego Pago</h3>
+          <p>Anúncios estratégicos de alta performance para impulsionar suas vendas e escalar seus lucros.</p>
+        </div>
+        <div class="servico-card">
+          <div class="card-img-wrapper">
+            <img src="img/Produtos/web-design.png" alt="Web Design">
+          </div>
+          <span class="servico-numero">06</span>
+          <h3>Web Design Premium</h3>
+          <p>Desenvolvimento de sites e landing pages de luxo, com foco em conversão e experiência exclusiva.</p>
+        </div>
       </div>
-      <button class="scroll-btn btn-next">
+      <button class="scroll-btn btn-next" aria-label="Próximo">
         <span class="material-symbols-outlined">chevron_right</span>
       </button>
     </div>
@@ -134,28 +185,79 @@
   <section id="portfolio" class="reveal">
     <div class="portfolio-header">
       <h2>NOSSO TRABALHO</h2>
+      <p class="portfolio-subtitle">Projetos de alta performance que geram impacto e viram referência.</p>
     </div>
-    <div class="portfolio-grid">
-      <div class="portfolio-item">
-        <div class="portfolio-overlay">
-          <p>Branding · Docel</p>
+
+    <div class="portfolio-slider-wrapper">
+      <button class="portfolio-arrow arrow-prev" aria-label="Anterior">
+        <span class="material-symbols-outlined">chevron_left</span>
+      </button>
+
+      <div class="portfolio-track">
+        <!-- Item 1 -->
+        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800')">
+          <div class="portfolio-card-overlay"></div>
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-category">Branding & Design</span>
+            <h3 class="portfolio-card-title">Branding · Docel</h3>
+            <p class="portfolio-card-description">Nova identidade visual completa e posicionamento premium de marca.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&q=80&w=800')">
+          <div class="portfolio-card-overlay"></div>
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-category">Produção Audiovisual</span>
+            <h3 class="portfolio-card-title">Vídeo · Speedmax</h3>
+            <p class="portfolio-card-description">Comercial cinematográfico de alta velocidade para lançamento nacional.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?auto=format&fit=crop&q=80&w=800')">
+          <div class="portfolio-card-overlay"></div>
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-category">Social Media</span>
+            <h3 class="portfolio-card-title">Social Media · Rojesul</h3>
+            <p class="portfolio-card-description">Direção criativa, conteúdo estratégico e crescimento acelerado de redes.</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=800')">
+          <div class="portfolio-card-overlay"></div>
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-category">Produção Audiovisual</span>
+            <h3 class="portfolio-card-title">Live · Evento</h3>
+            <p class="portfolio-card-description">Transmissão profissional multicâmera e cobertura de evento corporativo.</p>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=800')">
+          <div class="portfolio-card-overlay"></div>
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-category">Branding Criativo</span>
+            <h3 class="portfolio-card-title">Branding · Netflix Concept</h3>
+            <p class="portfolio-card-description">Estudo conceitual de marca focando em novas mídias e entretenimento.</p>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1542744094-24638ea0b3b5?auto=format&fit=crop&q=80&w=800')">
+          <div class="portfolio-card-overlay"></div>
+          <div class="portfolio-card-content">
+            <span class="portfolio-card-category">Marketing Digital</span>
+            <h3 class="portfolio-card-title">Digital · TechHub</h3>
+            <p class="portfolio-card-description">Estratégias de lançamento digital integradas com tráfego pago de alto ROI.</p>
+          </div>
         </div>
       </div>
-      <div class="portfolio-item">
-        <div class="portfolio-overlay">
-          <p>Vídeo · Speedmax</p>
-        </div>
-      </div>
-      <div class="portfolio-item">
-        <div class="portfolio-overlay">
-          <p>Social Media · Rojesul</p>
-        </div>
-      </div>
-      <div class="portfolio-item">
-        <div class="portfolio-overlay">
-          <p>Live · Evento</p>
-        </div>
-      </div>
+
+      <button class="portfolio-arrow arrow-next" aria-label="Próximo">
+        <span class="material-symbols-outlined">chevron_right</span>
+      </button>
     </div>
   </section>
 
