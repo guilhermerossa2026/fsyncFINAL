@@ -109,11 +109,37 @@
 
   <section id="sobre" class="reveal">
     <div class="sobre-texto">
-      <h2>CRIAMOS DE FORMA AUTÊNTICA E COM ESTRATÉGIA.</h2>
-      <p>Somos uma equipe de profissionais dedicados a criar marcas que se destacam no mercado. Combinamos criatividade e estratégia para entregar resultados que superam as expectativas.</p>
+      <span class="sobre-tag">O Estúdio</span>
+      <h2>CRIAMOS DE FORMA <span class="text-gradient">AUTÊNTICA</span> E COM <span class="text-gradient">ESTRATÉGIA</span>.</h2>
+      <p>Somos uma equipe de profissionais dedicados a estruturar e posicionar marcas corporativas de alto padrão. Unimos direção de arte autoral, narrativa cinematográfica e inteligência de negócios para fazer da sua empresa a principal referência de mercado.</p>
+      
+      <div class="sobre-diferenciais">
+        <div class="diferencial-item">
+          <span class="material-symbols-outlined">workspace_premium</span>
+          <span>Posicionamento de Luxo</span>
+        </div>
+        <div class="diferencial-item">
+          <span class="material-symbols-outlined">videocam</span>
+          <span>Direção Cinematográfica</span>
+        </div>
+        <div class="diferencial-item">
+          <span class="material-symbols-outlined">insights</span>
+          <span>Design e Estratégia</span>
+        </div>
+      </div>
     </div>
     <div class="sobre-imagem">
-      <div class="imagem-placeholder"></div>
+      <div class="sobre-img-wrapper">
+        <img src="img/o-estudio.png" alt="FSYNC Studio Workspace">
+        
+        <div class="sobre-badge">
+          <span class="material-symbols-outlined">star</span>
+          <div class="sobre-badge-text">
+            <strong>EST. 2020</strong>
+            <span>Branding & Vídeo de Elite</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -185,7 +211,15 @@
   <section id="portfolio" class="reveal">
     <div class="portfolio-header">
       <h2>NOSSO TRABALHO</h2>
-      <p class="portfolio-subtitle">Projetos de alta performance que geram impacto e viram referência.</p>
+      
+      <!-- Filtros do Portfólio -->
+      <div class="portfolio-filters">
+        <button class="portfolio-filter-btn ativo" data-filter="all">Todos</button>
+        <button class="portfolio-filter-btn" data-filter="branding">Branding</button>
+        <button class="portfolio-filter-btn" data-filter="video">Vídeo</button>
+        <button class="portfolio-filter-btn" data-filter="social">Social Media</button>
+        <button class="portfolio-filter-btn" data-filter="digital">Digital</button>
+      </div>
     </div>
 
     <div class="portfolio-slider-wrapper">
@@ -195,7 +229,8 @@
 
       <div class="portfolio-track">
         <!-- Item 1 -->
-        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800')">
+        <div class="portfolio-card" data-category="branding">
+          <div class="portfolio-card-bg" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800')"></div>
           <div class="portfolio-card-overlay"></div>
           <div class="portfolio-card-content">
             <span class="portfolio-card-category">Branding & Design</span>
@@ -205,7 +240,8 @@
         </div>
 
         <!-- Item 2 -->
-        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&q=80&w=800')">
+        <div class="portfolio-card" data-category="video">
+          <div class="portfolio-card-bg" style="background-image: url('https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&q=80&w=800')"></div>
           <div class="portfolio-card-overlay"></div>
           <div class="portfolio-card-content">
             <span class="portfolio-card-category">Produção Audiovisual</span>
@@ -215,7 +251,8 @@
         </div>
 
         <!-- Item 3 -->
-        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?auto=format&fit=crop&q=80&w=800')">
+        <div class="portfolio-card" data-category="social">
+          <div class="portfolio-card-bg" style="background-image: url('https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?auto=format&fit=crop&q=80&w=800')"></div>
           <div class="portfolio-card-overlay"></div>
           <div class="portfolio-card-content">
             <span class="portfolio-card-category">Social Media</span>
@@ -225,7 +262,8 @@
         </div>
 
         <!-- Item 4 -->
-        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=800')">
+        <div class="portfolio-card" data-category="video">
+          <div class="portfolio-card-bg" style="background-image: url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=800')"></div>
           <div class="portfolio-card-overlay"></div>
           <div class="portfolio-card-content">
             <span class="portfolio-card-category">Produção Audiovisual</span>
@@ -235,7 +273,8 @@
         </div>
 
         <!-- Item 5 -->
-        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=800')">
+        <div class="portfolio-card" data-category="branding">
+          <div class="portfolio-card-bg" style="background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=80&w=800')"></div>
           <div class="portfolio-card-overlay"></div>
           <div class="portfolio-card-content">
             <span class="portfolio-card-category">Branding Criativo</span>
@@ -245,7 +284,8 @@
         </div>
 
         <!-- Item 6 -->
-        <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1542744094-24638ea0b3b5?auto=format&fit=crop&q=80&w=800')">
+        <div class="portfolio-card" data-category="digital">
+          <div class="portfolio-card-bg" style="background-image: url('https://images.unsplash.com/photo-1542744094-24638ea0b3b5?auto=format&fit=crop&q=80&w=800')"></div>
           <div class="portfolio-card-overlay"></div>
           <div class="portfolio-card-content">
             <span class="portfolio-card-category">Marketing Digital</span>
@@ -258,6 +298,9 @@
       <button class="portfolio-arrow arrow-next" aria-label="Próximo">
         <span class="material-symbols-outlined">chevron_right</span>
       </button>
+
+      <!-- Paginação Dots -->
+      <div class="portfolio-dots"></div>
     </div>
   </section>
 
