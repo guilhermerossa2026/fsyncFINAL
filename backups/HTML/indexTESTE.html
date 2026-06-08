@@ -5,15 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FSYNC STUDIO® — Sua marca está a um SIM de virar referência</title>
 
-  <!-- Google Fonts -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;0,900;1,900&family=Barlow+Condensed:wght@400;600;700;900&display=swap" rel="stylesheet" />
 
   <style>
-    /* ============================================
-       RESET & BASE
-    ============================================ */
+
     *, *::before, *::after {
       margin: 0;
       padding: 0;
@@ -43,9 +41,7 @@
       cursor: none;
     }
 
-    /* ============================================
-       CUSTOM CURSOR
-    ============================================ */
+
     .cursor {
       position: fixed;
       width: 10px;
@@ -75,9 +71,7 @@
       opacity: 1;
     }
 
-    /* ============================================
-       NAVIGATION
-    ============================================ */
+
     nav {
       position: fixed;
       top: 0;
@@ -188,9 +182,7 @@
       filter: invert(0);
     }
 
-    /* ============================================
-       HERO SECTION
-    ============================================ */
+
     #home {
       min-height: 100vh;
       padding: 120px 40px 60px;
@@ -313,7 +305,7 @@
       color: var(--black);
     }
 
-    /* Hero Right */
+
     .hero-right {
       display: flex;
       flex-direction: column;
@@ -364,7 +356,7 @@
       white-space: nowrap;
     }
 
-    /* Hero bottom strip */
+
     .hero-strip {
       grid-column: 1 / -1;
       display: flex;
@@ -404,9 +396,7 @@
       background: var(--gray-light);
     }
 
-    /* ============================================
-       MARQUEE (full-width scrolling text)
-    ============================================ */
+
     .marquee-section {
       overflow: hidden;
       background: var(--black);
@@ -439,9 +429,7 @@
       margin-left: 24px;
     }
 
-    /* ============================================
-       CLIENTS LOGOS SECTION
-    ============================================ */
+
     .clients-section {
       padding: 60px 40px;
       overflow: hidden;
@@ -485,9 +473,7 @@
       color: var(--black);
     }
 
-    /* ============================================
-       SECTION: SOBRE / QUEM SOMOS
-    ============================================ */
+
     #sobre {
       padding: 100px 40px;
       display: grid;
@@ -607,9 +593,7 @@
       padding: 14px 20px;
     }
 
-    /* ============================================
-       SECTION: SERVIÇOS / PRODUTOS
-    ============================================ */
+
     #servicos {
       padding: 100px 40px;
       background: var(--black);
@@ -709,9 +693,7 @@
       color: var(--red);
     }
 
-    /* ============================================
-       SECTION: PORTFÓLIO / RESULTADOS
-    ============================================ */
+
     #portfolio {
       padding: 100px 40px;
     }
@@ -810,9 +792,7 @@
       letter-spacing: -0.02em;
     }
 
-    /* ============================================
-       SECTION: CTA / CONTATO
-    ============================================ */
+
     #contato {
       padding: 120px 40px;
       background: var(--black);
@@ -929,9 +909,7 @@
       border-color: var(--white);
     }
 
-    /* ============================================
-       FOOTER
-    ============================================ */
+
     footer {
       background: var(--black);
       border-top: 1px solid rgba(255,255,255,0.06);
@@ -980,9 +958,7 @@
       color: var(--white);
     }
 
-    /* ============================================
-       SCROLL REVEAL
-    ============================================ */
+
     .reveal {
       opacity: 0;
       transform: translateY(32px);
@@ -994,9 +970,7 @@
       transform: translateY(0);
     }
 
-    /* ============================================
-       ANIMATIONS
-    ============================================ */
+
     @keyframes slideUp {
       to {
         opacity: 1;
@@ -1027,9 +1001,7 @@
       to   { transform: translateX(-50%); }
     }
 
-    /* ============================================
-       MOBILE MENU TOGGLE (placeholder)
-    ============================================ */
+
     .nav-mobile-toggle {
       display: none;
       flex-direction: column;
@@ -1046,9 +1018,7 @@
       transition: all 0.3s;
     }
 
-    /* ============================================
-       RESPONSIVE
-    ============================================ */
+
     @media (max-width: 900px) {
       nav {
         padding: 18px 24px;
@@ -1145,11 +1115,11 @@
 </head>
 <body>
 
-  <!-- Custom Cursor -->
+
   <div class="cursor" id="cursor"></div>
   <div class="cursor-ring" id="cursorRing"></div>
 
-  <!-- ==================== NAVIGATION ==================== -->
+
   <nav id="navbar">
     <div class="nav-left">
       <a href="#sobre" class="nav-link bordered">Estúdio</a>
@@ -1157,7 +1127,7 @@
     </div>
 
     <div class="nav-logo">
-      <!-- Logo text como fallback - substituir pela imagem quando integrado -->
+
       <span style="font-family: 'Bebas Neue', sans-serif; font-size: 20px; letter-spacing: 0.08em; color: #0a0a0a;">FSYNC<span style="color: #e8192c;">STUDIO</span>®</span>
     </div>
 
@@ -1173,7 +1143,7 @@
     </div>
   </nav>
 
-  <!-- ==================== HERO ==================== -->
+
   <section id="home">
     <div class="hero-left">
       <p class="hero-eyebrow">Estúdio de conteúdo · Araranguá/SC</p>
@@ -1231,10 +1201,10 @@
     </div>
   </section>
 
-  <!-- ==================== MARQUEE ==================== -->
+
   <div class="marquee-section">
     <div class="marquee-track">
-      <!-- Duplicado para loop infinito -->
+
       <span class="marquee-item">CONTEÚDO <span class="red">ESTRATÉGICO</span><span class="dot">·</span></span>
       <span class="marquee-item">BRANDING <span class="red">AUTÊNTICO</span><span class="dot">·</span></span>
       <span class="marquee-item">VÍDEO <span class="red">PROFISSIONAL</span><span class="dot">·</span></span>
@@ -1248,12 +1218,12 @@
     </div>
   </div>
 
-  <!-- ==================== CLIENTS ==================== -->
+
   <section class="clients-section">
     <p class="clients-label reveal">Empresas que confiam na Fsync</p>
     <div class="clients-track-wrapper">
       <div class="clients-track">
-        <!-- Duplicado para loop -->
+
         <span class="client-logo">Rojesul</span>
         <span class="client-logo">Creata Engenharia</span>
         <span class="client-logo">Speedmax Pneus</span>
@@ -1272,7 +1242,7 @@
     </div>
   </section>
 
-  <!-- ==================== SOBRE ==================== -->
+
   <section id="sobre">
     <div class="sobre-text reveal">
       <span class="section-tag">Quem somos</span>
@@ -1294,7 +1264,7 @@
     </div>
   </section>
 
-  <!-- ==================== SERVIÇOS ==================== -->
+
   <section id="servicos">
     <span class="section-tag reveal">O que fazemos</span>
     <h2 class="section-headline reveal">NOSSOS<br/><em>PRODUTOS</em></h2>
@@ -1335,7 +1305,7 @@
     </div>
   </section>
 
-  <!-- ==================== PORTFÓLIO ==================== -->
+
   <section id="portfolio">
     <div class="portfolio-header">
       <div>
@@ -1383,7 +1353,7 @@
     </div>
   </section>
 
-  <!-- ==================== CTA / CONTATO ==================== -->
+
   <section id="contato">
     <div class="cta-bg-text">FSYNCSTUDIO</div>
 
@@ -1401,7 +1371,7 @@
     </div>
   </section>
 
-  <!-- ==================== FOOTER ==================== -->
+
   <footer>
     <div class="footer-logo">FSYNC<span>STUDIO</span>®</div>
     <p class="footer-copy">© 2025 Fsync Studio · Araranguá/SC</p>
@@ -1413,9 +1383,9 @@
     </div>
   </footer>
 
-  <!-- ==================== SCRIPTS ==================== -->
+
   <script>
-    // Custom cursor
+
     const cursor = document.getElementById('cursor');
     const cursorRing = document.getElementById('cursorRing');
     let mouseX = 0, mouseY = 0;
@@ -1428,7 +1398,7 @@
       cursor.style.top = mouseY + 'px';
     });
 
-    // Smooth ring follow
+
     function animateCursor() {
       ringX += (mouseX - ringX) * 0.12;
       ringY += (mouseY - ringY) * 0.12;
@@ -1438,7 +1408,7 @@
     }
     animateCursor();
 
-    // Cursor scale on hover
+
     document.querySelectorAll('a, button').forEach(el => {
       el.addEventListener('mouseenter', () => {
         cursor.style.transform = 'translate(-50%, -50%) scale(2)';
@@ -1452,7 +1422,7 @@
       });
     });
 
-    // Nav scroll shrink
+
     const navbar = document.getElementById('navbar');
     window.addEventListener('scroll', () => {
       if (window.scrollY > 60) {
@@ -1462,12 +1432,12 @@
       }
     });
 
-    // Scroll reveal
+
     const reveals = document.querySelectorAll('.reveal');
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry, i) => {
         if (entry.isIntersecting) {
-          // Slight stagger for grouped elements
+
           setTimeout(() => {
             entry.target.classList.add('visible');
           }, 100);

@@ -3,7 +3,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const menuMobile = document.getElementById('menuMobile');
   const header = document.getElementById('header');
 
-  // Menu Mobile
   menuToggle.addEventListener('click', () => {
     menuMobile.classList.toggle('ativo');
     const spans = menuToggle.querySelectorAll('span');
@@ -19,7 +18,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Fechar menu mobile ao clicar em link
   document.querySelectorAll('.menu-mobile a').forEach(link => {
     link.addEventListener('click', () => {
       menuMobile.classList.remove('ativo');
@@ -30,7 +28,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Header Scroll
   window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
       header.classList.add('scrolled');
@@ -39,7 +36,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Scroll de Serviços
   const grid = document.querySelector('.servicos-grid');
   const btnPrev = document.querySelector('.btn-prev');
   const btnNext = document.querySelector('.btn-next');
@@ -63,11 +59,9 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     grid.addEventListener('scroll', updateServiceArrows);
-    // Inicialização
     setTimeout(updateServiceArrows, 100);
   }
 
-  // Slider de Portfólio (Nosso Trabalho)
   const track = document.querySelector('.portfolio-track');
   const arrowPrev = document.querySelector('.arrow-prev');
   const arrowNext = document.querySelector('.arrow-next');
@@ -98,44 +92,42 @@ document.addEventListener('DOMContentLoaded', () => {
       arrowNext.classList.toggle('hidden', track.scrollLeft >= maxScroll - 15);
     };
 
-    // Criar os Pontos de Paginação (Dots) Dinamicamente
     const createDots = () => {
       if (!dotsContainer) return;
       dotsContainer.innerHTML = '';
       const visibleCards = track.querySelectorAll('.portfolio-card:not(.hide)');
-      
+
       visibleCards.forEach((card, index) => {
         const dot = document.createElement('div');
         dot.classList.add('portfolio-dot');
         if (index === 0) dot.classList.add('ativo');
-        
+
         dot.addEventListener('click', () => {
           const style = window.getComputedStyle(track);
           const gap = parseFloat(style.gap) || 24;
           const cardWidth = card.offsetWidth;
-          
+
           const targetScroll = index * (cardWidth + gap);
           track.scrollTo({ left: targetScroll, behavior: 'smooth' });
         });
-        
+
         dotsContainer.appendChild(dot);
       });
       updateActiveDot();
     };
 
-    // Atualizar o Dot Ativo com base no Scroll
     const updateActiveDot = () => {
       if (!dotsContainer) return;
       const visibleCards = track.querySelectorAll('.portfolio-card:not(.hide)');
       if (visibleCards.length === 0) return;
-      
+
       const style = window.getComputedStyle(track);
       const gap = parseFloat(style.gap) || 24;
       const cardWidth = visibleCards[0].offsetWidth;
       const scrollPosition = track.scrollLeft;
-      
+
       const activeIndex = Math.round(scrollPosition / (cardWidth + gap));
-      
+
       const dots = dotsContainer.querySelectorAll('.portfolio-dot');
       dots.forEach((dot, index) => {
         dot.classList.toggle('ativo', index === activeIndex);
@@ -147,14 +139,13 @@ document.addEventListener('DOMContentLoaded', () => {
       updateActiveDot();
     });
 
-    // Lógica de Filtro dos Cards
     filterButtons.forEach(btn => {
       btn.addEventListener('click', () => {
         filterButtons.forEach(b => b.classList.remove('ativo'));
         btn.classList.add('ativo');
-        
+
         const filterValue = btn.getAttribute('data-filter');
-        
+
         cards.forEach(card => {
           const category = card.getAttribute('data-category');
           if (filterValue === 'all' || category === filterValue) {
@@ -169,7 +160,7 @@ document.addEventListener('DOMContentLoaded', () => {
             card.classList.add('hide');
           }
         });
-        
+
         track.scrollTo({ left: 0, behavior: 'smooth' });
         setTimeout(() => {
           createDots();
@@ -178,7 +169,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
 
-    // Suporte a Mouse Drag (Arrastar com o mouse no Desktop)
     let isDown = false;
     let startX;
     let scrollLeft;
@@ -221,7 +211,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 100);
   }
 
-  // Intersection Observer para Reveal
   const revealElements = document.querySelectorAll('.reveal');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {

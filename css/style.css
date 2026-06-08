@@ -46,7 +46,6 @@ header {
   z-index: 1000;
   transition: all 0.4s ease;
 
-  /* Corrige bug de renderização GPU (camada fantasma/duplicada) no Chrome/Safari */
   transform: translate3d(0, 0, 0);
   -webkit-transform: translate3d(0, 0, 0);
   backface-visibility: hidden;
@@ -120,7 +119,7 @@ nav a:hover::after {
 }
 
 .btn-contrate::after {
-  content: none !important; /* Desativa a animação de barra/linha vermelha sob o botão Contrate */
+  content: none !important;
 }
 
 .btn-contrate:hover {
@@ -231,7 +230,7 @@ nav a:hover::after {
   flex: 1.2;
   position: relative;
   z-index: 1;
-  max-width: 780px; /* Permite que o H1 caiba perfeitamente em duas linhas elegantes */
+  max-width: 780px;
 }
 
 .hero-direita {
@@ -290,7 +289,6 @@ nav a:hover::after {
   box-shadow: var(--gradiente-sombra);
 }
 
-/* Mockup de Vídeo na Direita */
 .hero-media-wrapper {
   position: relative;
   width: 100%;
@@ -581,14 +579,14 @@ nav a:hover::after {
   max-width: 1440px;
   margin: 0 auto;
   padding: 0 40px 10px;
-  text-align: left; /* Alinhado à esquerda */
+  text-align: left;
   width: 100%;
 }
 
 .produtos-header h2 {
   font-family: var(--font-bebas);
   font-size: clamp(40px, 8vw, 72px);
-  margin-bottom: 0; /* Zerado pois não há mais subtítulo */
+  margin-bottom: 0;
   letter-spacing: 1px;
   color: var(--preto);
 }
@@ -704,8 +702,8 @@ nav a:hover::after {
 .portfolio-header {
   max-width: 1440px;
   margin: 0 auto;
-  padding: 80px 40px 10px; /* Reduzido top de 100px para 80px, bottom de 30px para 10px */
-  text-align: left; /* Alinhado à esquerda */
+  padding: 80px 40px 10px;
+  text-align: left;
   width: 100%;
 }
 
@@ -768,13 +766,13 @@ nav a:hover::after {
   overflow-x: auto;
   scroll-behavior: smooth;
   scroll-snap-type: x mandatory;
-  scrollbar-width: none; /* Firefox */
-  padding: 20px calc((100vw - 280px) / 2) 40px; /* Center cards perfectly on mobile */
+  scrollbar-width: none;
+  padding: 20px calc((100vw - 280px) / 2) 40px;
   cursor: grab;
 }
 
 .portfolio-track::-webkit-scrollbar {
-  display: none; /* Chrome/Safari */
+  display: none;
 }
 
 .portfolio-track:active {
@@ -783,7 +781,7 @@ nav a:hover::after {
 
 .portfolio-card {
   flex: 0 0 280px;
-  height: 360px; /* Altura controlada no mobile */
+  height: 360px;
   border-radius: 20px;
   position: relative;
   overflow: hidden;
@@ -797,7 +795,6 @@ nav a:hover::after {
   user-select: none;
 }
 
-/* Estado ocultado do card quando filtrado */
 .portfolio-card.hide {
   display: none !important;
 }
@@ -879,13 +876,11 @@ nav a:hover::after {
     transform 0.4s ease;
 }
 
-/* Hover effects */
 .portfolio-card:hover {
   transform: scale(1.02);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
 }
 
-/* Efeito de zoom na imagem de fundo interna */
 .portfolio-card:hover .portfolio-card-bg {
   transform: scale(1.08);
 }
@@ -903,7 +898,6 @@ nav a:hover::after {
   transform: translateY(0);
 }
 
-/* Paginação Dots */
 .portfolio-dots {
   display: flex;
   justify-content: center;
@@ -932,7 +926,6 @@ nav a:hover::after {
   box-shadow: var(--gradiente-sombra);
 }
 
-/* Setas de navegação Glassmorphic */
 .portfolio-arrow {
   position: absolute;
   top: calc(50% - 40px);
@@ -987,15 +980,14 @@ nav a:hover::after {
   pointer-events: none;
 }
 
-/* Responsividade Customizada para telas maiores */
 @media (min-width: 768px) {
   .portfolio-track {
-    padding: 30px calc((100vw - 420px) / 2) 50px; /* Centralização com sneak-peek no desktop */
+    padding: 30px calc((100vw - 420px) / 2) 50px;
     gap: 32px;
   }
   .portfolio-card {
     flex: 0 0 420px;
-    height: 310px; /* Altura super equilibrada para evitar cortes e manter proporção */
+    height: 310px;
   }
   .portfolio-arrow.arrow-prev {
     left: 30px;
@@ -1011,7 +1003,7 @@ nav a:hover::after {
     gap: 40px;
   }
   .portfolio-card {
-    flex: 0 0 350px; /* Visual de 3 cards perfeitamente distribuídos */
+    flex: 0 0 350px;
     height: 300px;
     scroll-snap-align: start;
   }

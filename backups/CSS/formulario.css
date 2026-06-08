@@ -12,8 +12,8 @@
 
 body {
   background-color: var(--preto);
-  min-height: 100vh; /*altura da tela*/
+  min-height: 100vh;
   display: flex;
-  justify-content: center; /*para centralizar na horizontal*/
-  align-items: center; /*para centralizar na vertical*/
+  justify-content: center;
+  align-items: center;
 }
