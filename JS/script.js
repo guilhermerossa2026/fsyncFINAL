@@ -201,6 +201,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     window.addEventListener('resize', () => {
+      if (window.innerWidth > 1024) {
+        menuMobile.classList.remove('ativo');
+        menuToggle.querySelectorAll('span').forEach(span => {
+          span.style.transform = 'none';
+          span.style.opacity = '1';
+        });
+      }
       updatePortfolioArrows();
       createDots();
     });
