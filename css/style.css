@@ -1294,7 +1294,6 @@ footer {
   }
 }
 
-/* --- Ajustes para Mobile em Orientação Paisagem (Telas Baixas) --- */
 @media (max-height: 600px) and (max-width: 1024px) {
   #hero {
     padding: 100px 0 60px;
@@ -1315,7 +1314,6 @@ footer {
   }
 }
 
-/* Ajuste específico para o menu hambúrguer em aparelhos com altura muito reduzida */
 @media (max-height: 500px) {
   .menu-mobile {
     overflow-y: auto;
@@ -1328,7 +1326,6 @@ footer {
   }
 }
 
-/* --- Telas Ultra-wide e TVs (Legibilidade à distância) --- */
 @media (min-width: 1920px) {
   .hero-container,
   #sobre,
