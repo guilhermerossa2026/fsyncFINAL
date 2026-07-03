@@ -1,0 +1,10 @@
+# Exclude skills directory
+skills/
+
+# Exclude backups
+backups/
+
+# Exclude IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db

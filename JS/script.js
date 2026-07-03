@@ -228,4 +228,33 @@ document.addEventListener('DOMContentLoaded', () => {
   }, { threshold: 0.1 });
 
   revealElements.forEach(el => observer.observe(el));
+
+  // Form submission redirection to WhatsApp
+  const diagnosticoForm = document.getElementById('diagnosticoForm');
+  if (diagnosticoForm) {
+    diagnosticoForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const empresa = document.getElementById('empresa').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const desafio = document.getElementById('desafio').value.trim();
+
+      if (!empresa || !email || !desafio) {
+        alert('Por favor, preencha todos os campos do formulário.');
+        return;
+      }
+
+      // Format WhatsApp message
+      const text = `Olá Fsync Studio! Gostaria de solicitar um diagnóstico corporativo.
+
+*Nome/Empresa:* ${empresa}
+*E-mail:* ${email}
+*Desafio atual:* ${desafio}`;
+
+      const whatsappNumber = '5548996043906';
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+
+      window.open(whatsappUrl, '_blank');
+    });
+  }
 });
